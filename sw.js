@@ -1,9 +1,9 @@
 // Service Worker para BarberPro PWA
-const CACHE_NAME = 'barberpro-v3';
+const CACHE_NAME = 'barberpro-v4';
 const urlsToCache = [
-  '/barbearia-agendamento25/',
-  '/barbearia-agendamento25/index.html',
-  '/barbearia-agendamento25/dashboard-barberpro.html'
+  '/barbearia-miranda/',
+  '/barbearia-miranda/index.html',
+  '/barbearia-miranda/dashboard-barberpro.html'
 ];
 
 // Instalação do Service Worker
@@ -60,7 +60,7 @@ self.addEventListener('fetch', (event) => {
           }
           // Se não tem no cache, retorna uma resposta padrão
           if (event.request.mode === 'navigate') {
-            return caches.match('/barbearia-agendamento25/index.html');
+            return caches.match('/barbearia-miranda/index.html');
           }
         });
       })

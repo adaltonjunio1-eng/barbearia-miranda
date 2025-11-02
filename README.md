@@ -1,3 +1,12 @@
+
+---
+
+## 🎯 Projeto Personalizado
+
+- **Cliente:** barbeariamiranda
+- **Repositório:** barbearia-miranda
+- **Data:** 02/11/2025
+
 # Meu Projeto Visual
 
 Este é um projeto de aplicativo React que possui uma estrutura organizada e modular. Abaixo estão as principais características e arquivos do projeto:

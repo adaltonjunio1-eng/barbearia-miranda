@@ -1,8 +1,8 @@
 {
-  "name": "BarberPro - Sistema de Agendamento",
-  "short_name": "BarberPro",
-  "description": "Sistema profissional de agendamento para barbearias",
-  "start_url": "/barbearia-agendamento25/",
+  "name": "barbeariamiranda - Sistema de Agendamento",
+  "short_name": "barbeariamiranda",
+  "description": "Sistema profissional de agendamento para barbeariamiranda",
+  "start_url": "/barbearia-miranda/",
   "display": "standalone",
   "background_color": "#0f1419",
   "theme_color": "#00ff41",
@@ -21,6 +21,9 @@
       "purpose": "any maskable"
     }
   ],
-  "categories": ["business", "lifestyle"],
+  "categories": [
+    "business",
+    "lifestyle"
+  ],
   "screenshots": []
 }
